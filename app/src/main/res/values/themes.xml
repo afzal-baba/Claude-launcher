@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cuddle Launcher</string>
+    <color name="icon_bg">#FFC2D4</color>
+
+    <style name="Theme.Cuddle" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#FF7A9A</item>
+        <item name="colorAccent">#FF7A9A</item>
+        <item name="android:windowBackground">#FFE3EC</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowShowWallpaper">false</item>
+    </style>
+</resources>
